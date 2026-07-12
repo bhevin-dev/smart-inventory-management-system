@@ -1,0 +1,58 @@
+/* Suppliers Page */
+.suppliers-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.supplier-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.supplier-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.supplier-name {
+  font-weight: 500;
+}
+
+.email-link {
+  color: var(--primary);
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+.rating {
+  color: #F59E0B;
+  font-size: 0.875rem;
+}
+
+.btn-icon.warning {
+  opacity: 0.7;
+}
+
+.btn-icon.warning:hover {
+  opacity: 1;
+}
+
+.btn-icon.success {
+  opacity: 0.7;
+}
+
+.btn-icon.success:hover {
+  opacity: 1;
+}

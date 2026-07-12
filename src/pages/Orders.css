@@ -1,0 +1,19 @@
+/* Orders Page */
+.orders-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.order-link {
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.order-link:hover {
+  text-decoration: underline;
+}
+
+.amount {
+  font-weight: 600;
+}
